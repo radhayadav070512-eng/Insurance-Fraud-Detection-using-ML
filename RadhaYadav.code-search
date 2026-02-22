@@ -1,0 +1,21 @@
+# Query: DandiMahendris
+# ContextLines: 1
+
+4 results - 1 file
+
+Auto-Insurance-Fraud-Detection-main\README.md:
+  156  <p align=center>
+  157: <img src="https://github.com/RadhaYadav/Insurance-Fraud-Detection/blob/main/pict/Preparetion%20Diagram.png"
+  158    width=350 height=420>
+
+  190  <p align=center>
+  191: <img src="https://github.com/RadhaYadav/Insurance-Fraud-Detection/blob/main/pict/Preprocessing%20Diagram.png"
+  192    width=500 height=550>
+
+  664  <p align=center>
+  665: <img src=https://github.com/RadhaYadav/Insurance-Fraud-Detection/blob/main/pict/Modelling%20Diagram.png
+  666    alt=Size Limit comment in pull request about bundle size changes
+
+  817  > 2. Make a clone of this repository or download files on this repository:
+  818: `git clone https://github.com/RadhaYadav/Insurance-Fraud-Detection.git` 
+  819  
